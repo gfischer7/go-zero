@@ -38,7 +38,7 @@ type (
 		table string
 	}
 
-	// User defines an data structure for mysql
+	// User defines a data structure for mysql
 	User struct {
 		ID         int64     `db:"id"`
 		User       string    `db:"user"`     // user
